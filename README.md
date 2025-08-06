@@ -13,9 +13,10 @@ Frameworks: React.js, Node.js, Express.js, MongoDB
 Interests: Gen AI, Data Visualization, Cloud Computing
 
 🌱 Currently Learning
-Advanced Gen AI integration
 
-Scalable cloud deployments
+- Advanced Gen AI integration
+
+- Scalable cloud deployments
 
 💼 Let’s Connect!
 
