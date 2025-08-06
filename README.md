@@ -5,6 +5,7 @@
 💡 I love creating intuitive, forward-thinking web applications using modern technologies. Always seeking new challenges and opportunities to learn, collaborate, and deliver real impact.
 
 🔧 Tech Stack
+
 Languages: JavaScript (ES6+), Python, SQL, Java
 
 Frameworks: React.js, Node.js, Express.js, MongoDB
