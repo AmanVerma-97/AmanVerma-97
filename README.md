@@ -1,16 +1,29 @@
-## Hi there 👋
+👋 Hi there! I’m Aman Verma
 
-<!--
-**AmanVerma-97/AmanVerma-97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Full Stack Developer | Gen AI Enthusiast | Problem Solver
 
-Here are some ideas to get you started:
+💡 I love creating intuitive, forward-thinking web applications using modern technologies. Always seeking new challenges and opportunities to learn, collaborate, and deliver real impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Tech Stack
+Languages: JavaScript (ES6+), Python, SQL, Java
+
+Frameworks: React.js, Node.js, Express.js, MongoDB
+
+Interests: Gen AI, Data Visualization, Cloud Computing
+
+🌱 Currently Learning
+Advanced Gen AI integration
+
+Scalable cloud deployments
+
+💼 Let’s Connect!
+
+🌐 Portfolio : amanverma.codes
+
+🔗 LinkedIn : www.linkedin.com/in/amanv97
+
+📫 Email: amanv191097@gmail.com
+
+“Curiosity drives me, code empowers me, and every project is an opportunity to grow and make a difference.”
+
+✨ Always open to collaboration, feedback, and cool opportunities! Drop me a message or connect above.
