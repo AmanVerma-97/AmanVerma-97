@@ -20,7 +20,7 @@ Interests: Gen AI, Data Visualization, Cloud Computing
 
 💼 Let’s Connect!
 
-🌐 Portfolio : amanverma.codes
+🌐 Portfolio : www.amanverma.codes
 
 🔗 LinkedIn : www.linkedin.com/in/amanv97
 
